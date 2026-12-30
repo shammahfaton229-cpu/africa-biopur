@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AFRICA BIOPUR — Coopérative Agricole Panafricaine Biologique</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body class="compact-mode">
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#accueil" class="logo">
+        <img src="images/logo.jpeg" alt="Logo AFRICA BIOPUR" class="logo-img" />
+        <span>AFRICA <strong>BIOPUR</strong></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#vision">Vision</a>
+        <a href="#bonou">Bonou</a>
+        <a href="#simulateur">Rentabilité</a>
+        <a href="#adhesion">Adhésion</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#videos">Vidéos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#inscription" class="btn-nav">Rejoindre</a>
+        <button type="button" class="btn-outline-sm" id="toggleAllSections">Voir tout le texte</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="accueil" class="hero">
+    <div class="container hero-content">
+      <img src="images/logo.jpeg" alt="Emblème AFRICA BIOPUR" class="hero-logo" />
+      <p class="badge">Cotonou, République du Bénin • Projet Panafricain</p>
+      <h1>Coopérative Agricole Panafricaine Biologique</h1>
+      <p class="hero-slogan">
+        « Cultiver la terre, préserver la vie, produire la richesse et bâtir l’Afrique par son agriculture biologique de type nouveau. »
+      </p>
+      <div class="hero-actions">
+        <a href="#inscription" class="btn btn-primary">Devenir Membre / Investisseur</a>
+        <a href="#bonou" class="btn btn-outline">Découvrir Bonou (350–400 ha)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIE PHOTOS (VISIBLE DÈS L'ACCUEIL) -->
+  <section id="galerie" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Galerie Photos</h2>
+        <p>Cliquez sur une photo pour l’agrandir en plein écran.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item" data-src="images/Identit%C3%A9%20officielle%20AFRICA%20BIOPUR.jfif" data-caption="Identité officielle AFRICA BIOPUR">
+          <img src="images/Identit%C3%A9%20officielle%20AFRICA%20BIOPUR.jfif" alt="Identité officielle AFRICA BIOPUR" onerror="this.dataset.fallback='true';this.src='images/logo.jpeg'" />
+          <figcaption>Identité officielle AFRICA BIOPUR</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-src="images/Vall%C3%A9e%20de%20l%E2%80%99Ou%C3%A9m%C3%A9%20%E2%80%94%20Site%20pilote%20de%20Bonou%20(350%E2%80%93400%20ha).png" data-caption="Vallée de l’Ouémé — Site pilote de Bonou (350–400 ha)">
+          <img src="images/Vall%C3%A9e%20de%20l%E2%80%99Ou%C3%A9m%C3%A9%20%E2%80%94%20Site%20pilote%20de%20Bonou%20(350%E2%80%93400%20ha).png" alt="Vallée de l’Ouémé — Site pilote de Bonou" onerror="this.dataset.fallback='true';this.src='images/logo.jpeg'" />
+          <figcaption>Site pilote de Bonou (350–400 ha)</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-src="images/Fili%C3%A8re%20Banane%20Cavendish%20dessert.jpg" data-caption="Filière Banane Cavendish dessert">
+          <img src="images/Fili%C3%A8re%20Banane%20Cavendish%20dessert.jpg" alt="Filière Banane Cavendish dessert" onerror="this.dataset.fallback='true';this.src='images/logo.jpeg'" />
+          <figcaption>Filière Banane Cavendish dessert</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-src="images/BANANE.jpeg" data-caption="Production de bananes — AFRICA BIOPUR">
+          <img src="images/BANANE.jpeg" alt="Production de bananes" onerror="this.dataset.fallback='true';this.src='images/logo.jpeg'" />
+          <figcaption>Bananes biologiques</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-src="images/MAIIS.jpeg" data-caption="Culture de maïs — Centre pilote">
+          <img src="images/MAIIS.jpeg" alt="Culture de maïs" onerror="this.dataset.fallback='true';this.src='images/logo.jpeg'" />
+          <figcaption>Maïs</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-src="images/MANIOC.jpeg" data-caption="Manioc panifiable — Transformation & filières">
+          <img src="images/MANIOC.jpeg" alt="Manioc panifiable" onerror="this.dataset.fallback='true';this.src='images/logo.jpeg'" />
+          <figcaption>Manioc panifiable</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-src="images/Biofertilisants%20ioniques%20(4Tree%20Booster%2C%204Soil%2C%20Bokashi).jpeg" data-caption="Biofertilisants ioniques (4Tree Booster, 4Soil, Bokashi)">
+          <img src="images/Biofertilisants%20ioniques%20(4Tree%20Booster%2C%204Soil%2C%20Bokashi).jpeg" alt="Biofertilisants ioniques" onerror="this.dataset.fallback='true';this.src='images/logo.jpeg'" />
+          <figcaption>Biofertilisants ioniques & Bokashi</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-src="images/BOSTER.jpeg" data-caption="Booster biologique — Fertilisation & vitalité">
+          <img src="images/BOSTER.jpeg" alt="Booster biologique" onerror="this.dataset.fallback='true';this.src='images/logo.jpeg'" />
+          <figcaption>Booster biologique</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-src="images/Pisciculture%20(40%20%C3%A9tangs%20de%201%20000%20m%C2%B2)%20%26%20Azolla.webp" data-caption="Pisciculture (40 étangs de 1 000 m²) & Azolla">
+          <img src="images/Pisciculture%20(40%20%C3%A9tangs%20de%201%20000%20m%C2%B2)%20%26%20Azolla.webp" alt="Pisciculture et Azolla" onerror="this.dataset.fallback='true';this.src='images/logo.jpeg'" />
+          <figcaption>Pisciculture (40 étangs) & Azolla</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDÉOS (VISIBLE DÈS L'ACCUEIL) -->
+  <section id="videos" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Vidéos & Interventions</h2>
+        <p>Messages officiels, présentations de la coopérative et perspectives d’Omer Tchanvoedou.</p>
+      </div>
+
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-frame">
+            <video controls preload="metadata" poster="images/Identit%C3%A9%20officielle%20AFRICA%20BIOPUR.jfif">
+              <source src="videos/Ce%20que%20vous%20devez%20savoir%20de%20Africa%20Bio%20Pur.mp4" type="video/mp4" />
+              Votre navigateur ne prend pas en charge la lecture vidéo.
+            </video>
+          </div>
+          <div class="video-body">
+            <h3>Ce que vous devez savoir de Africa Bio Pur</h3>
+            <p>Présentation essentielle de la coopérative, de sa mission biologique et de son organisation.</p>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-frame">
+            <video controls preload="metadata" poster="images/Vall%C3%A9e%20de%20l%E2%80%99Ou%C3%A9m%C3%A9%20%E2%80%94%20Site%20pilote%20de%20Bonou%20(350%E2%80%93400%20ha).png">
+              <source src="videos/%C3%80%20l%E2%80%99occasion%20de%20la%20Journ%C3%A9e%20mondiale%20de%20l%E2%80%99alimentation%20%E2%80%94%2016%20octobre%202026.mp4" type="video/mp4" />
+              Votre navigateur ne prend pas en charge la lecture vidéo.
+            </video>
+          </div>
+          <div class="video-body">
+            <h3>Journée mondiale de l’alimentation — 16 octobre 2026</h3>
+            <p>Message spécial consacré à la souveraineté alimentaire et à l’agriculture biologique.</p>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-frame">
+            <video controls preload="metadata" poster="images/logo.jpeg">
+              <source src="videos/Les%20D%C3%A9fis%20qui%20attendent%20le%20B%C3%A9nin%20en%202027%20selon%20Omer%20TCHANVOEDOU%2C%20Pr%C3%A9sident%20de%20Africa%20Bio%20Pur.mp4" type="video/mp4" />
+              Votre navigateur ne prend pas en charge la lecture vidéo.
+            </video>
+          </div>
+          <div class="video-body">
+            <h3>Les défis qui attendent le Bénin en 2027</h3>
+            <p>Analyse et perspectives par Omer Tchanvoedou, Président d’Africa Bio Pur.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISION & ATOUTS -->
+  <section id="vision" class="section collapsible-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Vision & Architecture Intégrée</h2>
+        <p>Une doctrine fondée sur l'agriculture écologique intelligente, la restauration des sols par des biofertilisants ioniques et la souveraineté alimentaire.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <h3>Coopérative Mère</h3>
+          <p>Gouvernance, mobilisation, encadrement technique, logistique, commercial et partenariats panafricains.</p>
+        </div>
+        <div class="card">
+          <h3>Fermes Centrales</h3>
+          <p>Grands pôles de production, démonstration, formation, recherche appliquée et biofertilisants (Centre de Bonou).</p>
+        </div>
+        <div class="card">
+          <h3>Fermes Satellites & CCM</h3>
+          <p>Réseau de producteurs sous contrat appuyés par les Centres communaux modernes (intrants, collecte, contrôle).</p>
+        </div>
+        <div class="card">
+          <h3>Filiale Agro-Industrielle</h3>
+          <p>Transformation, conditionnement, conservation, commercialisation nationale et exportation internationale.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENTRE PILOTE DE BONOU -->
+  <section id="bonou" class="section section-alt collapsible-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Centre Pilote Agro-Industriel de Bonou</h2>
+        <p>Implanté dans la commune de Bonou, au cœur de la vallée de l’Ouémé (République du Bénin), ce premier centre pilote s’étend sur une superficie foncière envisagée de 350 à 400 hectares entièrement clôturée et sécurisée. Il réunit en un même espace des exploitations végétales, animales et halieutiques, des unités de transformation, des infrastructures énergétiques et logistiques ainsi qu’un centre permanent de formation professionnelle et de recherche appliquée.</p>
+      </div>
+
+      <figure class="featured-banner gallery-item" data-src="images/Vall%C3%A9e%20de%20l%E2%80%99Ou%C3%A9m%C3%A9%20%E2%80%94%20Site%20pilote%20de%20Bonou%20(350%E2%80%93400%20ha).png" data-caption="Vallée de l’Ouémé — Site pilote de Bonou (350–400 ha)">
+        <img src="images/Vall%C3%A9e%20de%20l%E2%80%99Ou%C3%A9m%C3%A9%20%E2%80%94%20Site%20pilote%20de%20Bonou%20(350%E2%80%93400%20ha).png" alt="Vallée de l’Ouémé — Site pilote de Bonou (350–400 ha)" onerror="this.dataset.fallback='true';this.src='images/logo.jpeg'" />
+        <figcaption>Vallée de l’Ouémé — Site pilote de Bonou (350–400 ha)</figcaption>
+      </figure>
+
+      <div class="filters">
+        <button class="filter-btn active" data-category="all">Tout voir</button>
+        <button class="filter-btn" data-category="vivrier">Vivrier & Céréales</button>
+        <button class="filter-btn" data-category="fruitier">Bananes & Fruits</button>
+        <button class="filter-btn" data-category="epice">Épices & Maraîchage</button>
+        <button class="filter-btn" data-category="elevage">Élevage & Pisciculture</button>
+        <button class="filter-btn" data-category="infra">Infrastructures</button>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Spéculation / Activité</th>
+              <th>Catégorie</th>
+              <th>Superficie prévisionnelle</th>
+            </tr>
+          </thead>
+          <tbody id="cropsTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIMULATEUR BANANE CAVENDISH -->
+  <section id="simulateur" class="section collapsible-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Illustration Économique : Filière Banane Cavendish (50 ha)</h2>
+        <p>Simulation indicative basée sur un prix cible de 2 € / kg à l'exportation (hors pertes et déclassements).</p>
+      </div>
+
+      <div class="simulator-box">
+        <label for="yieldRange">
+          Rendement projeté : <strong id="yieldValue">60</strong> tonnes / ha
+        </label>
+        <input type="range" id="yieldRange" min="45" max="90" step="5" value="60" />
+
+        <div class="sim-results">
+          <div class="sim-stat">
+            <span>Production annuelle (50 ha)</span>
+            <strong id="totalTons">3 000 tonnes</strong>
+          </div>
+          <div class="sim-stat">
+            <span>Chiffre d'affaires brut estimé</span>
+            <strong id="totalRevenue">6 000 000 €</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NIVEAUX D'ADHÉSION -->
+  <section id="adhesion" class="section section-alt collapsible-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Conditions d'Adhésion & Niveaux de Participation</h2>
+        <p>Ouvert aux personnes physiques, entreprises, institutions, ONG et investisseurs (sans obligation de posséder un terrain).</p>
+      </div>
+
+      <div class="grid-5">
+        <div class="card pricing">
+          <span class="level">RDC • Niveau 0</span>
+          <h3>Membre simple</h3>
+          <p class="price">10 000 FCFA</p>
+          <p>Statut d'adhérent, informations et produits bio à prix avantageux (sans droit de vote).</p>
+        </div>
+        <div class="card pricing">
+          <span class="level">1er Étage</span>
+          <h3>Coopérateur fondateur</h3>
+          <p class="price">100 000 FCFA</p>
+          <p>1 part sociale min., droit de vote aux Assemblées générales et accès préférentiel.</p>
+        </div>
+        <div class="card pricing highlight">
+          <span class="level">2e Étage</span>
+          <h3>Coopérateur satellite</h3>
+          <p class="price">1 000 000 FCFA + terre</p>
+          <p>Appui technique, logistique, commercial et intégration au réseau de production.</p>
+        </div>
+        <div class="card pricing">
+          <span class="level">3e Étage</span>
+          <h3>Éligible administration</h3>
+          <p class="price">2 500 000 FCFA</p>
+          <p>Possibilité de postuler aux fonctions d'administrateur (sous réserve statutaire).</p>
+        </div>
+        <div class="card pricing">
+          <span class="level">4e Étage</span>
+          <h3>Partenaire stratégique</h3>
+          <p class="price">10 000 000 FCFA</p>
+          <p>Projets d'envergure et possibilité d'entrer au capital de la filiale SA.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section section-alt collapsible-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Questions Fréquentes (FAQ)</h2>
+        <p>Réponses rapides sur l'adhésion, les apports, le foncier et le suivi des souscriptions.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Faut-il posséder un terrain agricole pour adhérer à AFRICA BIOPUR ?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Non. L’adhésion est ouverte aux personnes physiques (sans distinction de nationalité), entreprises, institutions, ONG et investisseurs, même sans terrain. Un lopin de terre n’est mentionné qu’à partir du niveau Coopérateur satellite (2e étage).</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Quelle est la différence entre membre simple et coopérateur fondateur ?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Le membre simple (10 000 FCFA) accède aux informations et aux produits bio à prix avantageux sans droit de vote. À partir d’1 part sociale de 100 000 FCFA (1er étage), vous bénéficiez du statut de fondateur/souscripteur et du droit de vote aux Assemblées générales.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Comment finaliser l’adhésion après la pré-inscription sur le site ?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Après envoi du message à la Trésorerie générale sur WhatsApp (+229 66 40 71 00), réglez les frais d’adhésion sur le compte Mobile Money prévu, versez vos parts sociales sur le compte séquestre officiel (BIIC, Agence principale Saint-Michel, Cotonou) et transmettez les justificatifs.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Les chiffres de la filière Banane Cavendish sont-ils garantis ?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Non, ce sont des simulations indicatives basées sur des expériences locales (45 à 90 t/ha à 2 €/kg cible à l’export). Le business plan définitif intègre les pertes, déclassements et montées en charge.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Existe-t-il une commission pour l’apport d’affaires ?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Oui, selon les modalités convenues et validées, les mobilisateurs dont les opérations réalisées atteignent au moins 1 000 000 FCFA peuvent prétendre à une commission de 2 % à 5 % des montants effectivement mobilisés.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSCRIPTION WHATSAPP -->
+  <section id="inscription" class="section collapsible-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Devenir membre — Pré-inscription en ligne</h2>
+        <p>Implanté dans la commune de Bonou, au cœur de la vallée de l’Ouémé (République du Bénin), ce premier centre pilote s’étend sur une superficie foncière envisagée de 350 à 400 hectares entièrement clôturée et sécurisée. Il réunit en un même espace des exploitations végétales, animales et halieutiques, des unités de transformation, des infrastructures énergétiques et logistiques ainsi qu’un centre permanent de formation professionnelle et de recherche appliquée.</p>
+        <p class="form-note">Remplissez ce formulaire pour envoyer votre demande à la Trésorerie générale (<strong>+229 66 40 71 00</strong>).</p>
+      </div>
+
+      <form id="whatsappForm" class="form-box">
+        <div class="form-group">
+          <label for="fullName">Nom et prénoms</label>
+          <input type="text" id="fullName" required placeholder="Ex : KOFFI Jean" />
+        </div>
+        <div class="form-group">
+          <label for="phone">Numéro de téléphone (WhatsApp)</label>
+          <input type="tel" id="phone" required placeholder="Ex : +229 01 97 00 00 00" />
+        </div>
+        <div class="form-group">
+          <label for="tier">Niveau de participation souhaité</label>
+          <select id="tier" required>
+            <option value="RDC - Membre simple (10 000 FCFA)">RDC – Membre simple (10 000 FCFA)</option>
+            <option value="1er Étage - Coopérateur fondateur (100 000 FCFA)">1er Étage – Coopérateur fondateur (100 000 FCFA)</option>
+            <option value="2e Étage - Coopérateur satellite (1 000 000 FCFA + terre)">2e Étage – Coopérateur satellite (1 000 000 FCFA + terre)</option>
+            <option value="3e Étage - Éligible administration (2 500 000 FCFA)">3e Étage – Éligible administration (2 500 000 FCFA)</option>
+            <option value="4e Étage - Partenaire stratégique (10 000 000 FCFA)">4e Étage – Partenaire stratégique (10 000 000 FCFA)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Envoyer ma demande sur WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- MODALE DE DÉTAILS (OUVERTURE AU CLIC) -->
+  <div class="detail-modal" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="detail-panel">
+      <button class="detail-close" id="detailClose" aria-label="Fermer les détails">×</button>
+      <p class="detail-kicker" id="detailKicker">AFRICA BIOPUR</p>
+      <h2 id="detailTitle">Détails</h2>
+      <div id="detailBody"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX GALERIE -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Aperçu photo">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">×</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- FOOTER PROFESSIONNEL -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <img src="images/logo.jpeg" alt="Logo AFRICA BIOPUR" class="footer-logo" />
+            <div>
+              <strong>AFRICA BIOPUR</strong>
+              <p class="footer-sub">Coopérative Agricole Panafricaine Biologique</p>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Présidence : <strong>Omer Chanvoedou</strong><br />
+            Cotonou, République du Bénin • Centre pilote : Vallée de l’Ouémé (Bonou).
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Accès rapide</h4>
+          <ul class="footer-links">
+            <li><a href="#vision">Vision & Architecture</a></li>
+            <li><a href="#bonou">Centre pilote de Bonou</a></li>
+            <li><a href="#simulateur">Rentabilité Cavendish</a></li>
+            <li><a href="#adhesion">Niveaux d’adhésion</a></li>
+            <li><a href="#videos">Vidéos</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#inscription">Pré-inscription WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Banque & Souscriptions</h4>
+          <ul class="footer-meta">
+            <li><strong>Trésorerie (WhatsApp) :</strong> +229 66 40 71 00</li>
+            <li><strong>Banque séquestre :</strong> BIIC, Agence principale Saint-Michel, Cotonou</li>
+            <li><strong>Dépôt des bulletins :</strong> jusqu’au 3 décembre 2026</li>
+            <li><strong>Clôture 1er mandat :</strong> 31 décembre 2026 à 00 h</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 AFRICA BIOPUR — Prospectus commercial officiel. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
